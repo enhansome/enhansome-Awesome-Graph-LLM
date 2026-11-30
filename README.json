@@ -137,7 +137,7 @@
             "open_issues": 0,
             "owner": "WxxShirley",
             "repo": "LLMNodeBed",
-            "stars": 76,
+            "stars": 77,
             "topics": [
               "gnn",
               "graph-learning",
@@ -235,7 +235,7 @@
             "open_issues": 0,
             "owner": "BUPT-GAMMA",
             "repo": "ProGraph",
-            "stars": 35,
+            "stars": 36,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -325,7 +325,7 @@
             "open_issues": 7,
             "owner": "spcl",
             "repo": "graph-of-thoughts",
-            "stars": 2853,
+            "stars": 2852,
             "topics": [
               "graph-of-thoughts",
               "graph-structures",
@@ -1082,7 +1082,7 @@
                 "open_issues": 0,
                 "owner": "WxxShirley",
                 "repo": "LLMNodeBed",
-                "stars": 76,
+                "stars": 77,
                 "topics": [
                   "gnn",
                   "graph-learning",
@@ -1358,7 +1358,7 @@
                 "open_issues": 0,
                 "owner": "clear-nus",
                 "repo": "edc",
-                "stars": 199,
+                "stars": 200,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1787,7 +1787,7 @@
                 "open_issues": 9,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4145,
+                "stars": 4146,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1808,7 +1808,7 @@
                 "open_issues": 20,
                 "owner": "DEEP-PolyU",
                 "repo": "Awesome-GraphRAG",
-                "stars": 2685,
+                "stars": 2686,
                 "topics": [
                   "graphrag",
                   "graphrag-paper",
@@ -1879,7 +1879,7 @@
                 "open_issues": 5,
                 "owner": "XiaoxinHe",
                 "repo": "G-Retriever",
-                "stars": 561,
+                "stars": 560,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2138,10 +2138,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-06T07:37:13Z",
-                "open_issues": 141,
+                "open_issues": 142,
                 "owner": "OpenBMB",
                 "repo": "ChatDev",
-                "stars": 34901,
+                "stars": 34908,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2312,7 +2312,7 @@
                 "open_issues": 89,
                 "owner": "modelscope",
                 "repo": "ms-agent",
-                "stars": 4434,
+                "stars": 4437,
                 "topics": [
                   "agentic-insight",
                   "agentic-search",
@@ -2536,10 +2536,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-06T06:58:35Z",
-            "open_issues": 1416,
+            "open_issues": 1421,
             "owner": "pyg-team",
             "repo": "pytorch_geometric",
-            "stars": 24159,
+            "stars": 24163,
             "topics": [
               "deep-learning",
               "geometric-deep-learning",
@@ -2579,7 +2579,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:10:37.062Z",
+    "last_updated": "2026-11-30T21:40:45.727Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about Graph-Related LLMs.",
