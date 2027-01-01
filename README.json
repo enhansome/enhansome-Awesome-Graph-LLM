@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "PeterGriffinJin",
             "repo": "Awesome-Language-Model-on-Graphs",
-            "stars": 1002,
+            "stars": 1001,
             "topics": [
               "awesome-resources",
               "generative-ai",
@@ -43,10 +43,10 @@
             "language": null,
             "license": null,
             "last_commit": "2025-03-21T06:59:56Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "yhLeeee",
             "repo": "Awesome-LLMs-in-Graph-tasks",
-            "stars": 656,
+            "stars": 655,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -67,7 +67,7 @@
             "open_issues": 2,
             "owner": "HKUDS",
             "repo": "Awesome-LLM4Graph-Papers",
-            "stars": 367,
+            "stars": 366,
             "topics": [
               "fundation-models",
               "graph-algorithms",
@@ -116,7 +116,7 @@
             "open_issues": 0,
             "owner": "Arthur-Heng",
             "repo": "NLGraph",
-            "stars": 149,
+            "stars": 150,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -256,7 +256,7 @@
             "open_issues": 1,
             "owner": "squareRoot3",
             "repo": "GraphArena",
-            "stars": 34,
+            "stars": 35,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -325,7 +325,7 @@
             "open_issues": 7,
             "owner": "spcl",
             "repo": "graph-of-thoughts",
-            "stars": 2854,
+            "stars": 2860,
             "topics": [
               "graph-of-thoughts",
               "graph-structures",
@@ -354,7 +354,7 @@
             "open_issues": 0,
             "owner": "RUCAIBox",
             "repo": "StructGPT",
-            "stars": 414,
+            "stars": 413,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -375,7 +375,7 @@
             "open_issues": 2,
             "owner": "PeterGriffinJin",
             "repo": "Graph-CoT",
-            "stars": 311,
+            "stars": 312,
             "topics": [
               "agent",
               "graph",
@@ -428,7 +428,7 @@
             "open_issues": 28,
             "owner": "HKUDS",
             "repo": "GraphGPT",
-            "stars": 834,
+            "stars": 836,
             "topics": [
               "graph-learning",
               "graph-neural-networks",
@@ -524,7 +524,7 @@
             "open_issues": 13,
             "owner": "VITA-Group",
             "repo": "LLaGA",
-            "stars": 167,
+            "stars": 166,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -574,7 +574,7 @@
             "open_issues": 8,
             "owner": "alibaba",
             "repo": "GraphTranslator",
-            "stars": 122,
+            "stars": 121,
             "topics": [
               "citation-network",
               "gnn",
@@ -626,7 +626,7 @@
             "open_issues": 8,
             "owner": "W-rudder",
             "repo": "TEA-GLM",
-            "stars": 63,
+            "stars": 62,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -676,7 +676,7 @@
         {
           "node_type": "item",
           "title": "(WSDM '25) UniGLM: Training One Unified Language Model for Text-Attributed Graph Embedding [paper",
-          "description": "NYUSHCS/UniGLM",
+          "description": "DIRLab-NYUSH/UniGLM",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -687,7 +687,7 @@
             "license": "MIT",
             "last_commit": "2024-07-05T09:15:34Z",
             "open_issues": 2,
-            "owner": "NYUSHCS",
+            "owner": "DIRLab-NYUSH",
             "repo": "UniGLM",
             "stars": 14,
             "topics": []
@@ -697,7 +697,7 @@
         {
           "node_type": "item",
           "title": "(arXiv 2024.06) UniGLM: Training One Unified Language Model for Text-Attributed Graphs [paper",
-          "description": "NYUSHCS/UniGLM",
+          "description": "DIRLab-NYUSH/UniGLM",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -708,7 +708,7 @@
             "license": "MIT",
             "last_commit": "2024-07-05T09:15:34Z",
             "open_issues": 2,
-            "owner": "NYUSHCS",
+            "owner": "DIRLab-NYUSH",
             "repo": "UniGLM",
             "stars": 14,
             "topics": []
@@ -779,7 +779,7 @@
             "open_issues": 5,
             "owner": "minjiyoon",
             "repo": "MMGL",
-            "stars": 68,
+            "stars": 67,
             "topics": [
               "graph",
               "llm",
@@ -825,7 +825,7 @@
             "open_issues": 2,
             "owner": "yihedeng9",
             "repo": "GraphVis",
-            "stars": 7,
+            "stars": 6,
             "topics": []
           },
           "first_seen": "2026-08-28T20:25:18.079Z"
@@ -896,7 +896,7 @@
                 "open_issues": 1,
                 "owner": "Graph-Reasoner",
                 "repo": "Graph-Reasoning-LLM",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -938,7 +938,7 @@
                 "open_issues": 1,
                 "owner": "squareRoot3",
                 "repo": "GraphArena",
-                "stars": 34,
+                "stars": 35,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1013,7 +1013,7 @@
                 "open_issues": 3,
                 "owner": "CurryTang",
                 "repo": "Graph-LLM",
-                "stars": 316,
+                "stars": 317,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1138,7 +1138,7 @@
             {
               "node_type": "item",
               "title": "(arXiv 2024.06) GAugLLM: Improving Graph Contrastive Learning for Text-Attributed Graphs with Large Language Models [paper",
-              "description": "NYUSHCS/GAugLLM",
+              "description": "DIRLab-NYUSH/GAugLLM",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1149,7 +1149,7 @@
                 "license": "MIT",
                 "last_commit": "2024-07-05T09:13:18Z",
                 "open_issues": 2,
-                "owner": "NYUSHCS",
+                "owner": "DIRLab-NYUSH",
                 "repo": "GAugLLM",
                 "stars": 30,
                 "topics": []
@@ -1239,10 +1239,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-07-13T16:40:58Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "zjunlp",
                 "repo": "DeepKE",
-                "stars": 4485,
+                "stars": 4494,
                 "topics": [
                   "attribute-extraction",
                   "chinese",
@@ -1284,7 +1284,7 @@
                 "open_issues": 29,
                 "owner": "DataArcTech",
                 "repo": "ToG",
-                "stars": 665,
+                "stars": 666,
                 "topics": [
                   "iclr2024",
                   "knowledge-graph",
@@ -1309,7 +1309,7 @@
                 "open_issues": 8,
                 "owner": "RManLuo",
                 "repo": "reasoning-on-graphs",
-                "stars": 537,
+                "stars": 541,
                 "topics": [
                   "kg",
                   "knowledge",
@@ -1337,7 +1337,7 @@
                 "open_issues": 23,
                 "owner": "wyl-willing",
                 "repo": "MindMap",
-                "stars": 388,
+                "stars": 390,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1358,7 +1358,7 @@
                 "open_issues": 0,
                 "owner": "clear-nus",
                 "repo": "edc",
-                "stars": 200,
+                "stars": 204,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1515,7 +1515,7 @@
                 "open_issues": 0,
                 "owner": "meettyj",
                 "repo": "GNP",
-                "stars": 48,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1559,27 +1559,6 @@
                   "triple-extraction",
                   "webnlg"
                 ]
-              },
-              "first_seen": "2026-08-28T20:25:18.079Z"
-            },
-            {
-              "node_type": "item",
-              "title": "(NeurIPS'24) Large Language Models-guided Dynamic Adaptation for Temporal Knowledge Graph Reasoning [paper",
-              "description": "jiapuwang/LLM-DA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 763877748,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-01-04T03:35:01Z",
-                "open_issues": 6,
-                "owner": "jiapuwang",
-                "repo": "LLM-DA",
-                "stars": 40,
-                "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
             },
@@ -1698,7 +1677,7 @@
             {
               "node_type": "item",
               "title": "(arXiv 2024.06) MolecularGPT: Open Large Language Model (LLM) for Few-Shot Molecular Property Prediction [paper",
-              "description": "NYUSHCS/MolecularGPT",
+              "description": "DIRLab-NYUSH/MolecularGPT",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -1709,7 +1688,7 @@
                 "license": "Apache-2.0",
                 "last_commit": "2024-07-05T11:21:02Z",
                 "open_issues": 7,
-                "owner": "NYUSHCS",
+                "owner": "DIRLab-NYUSH",
                 "repo": "MolecularGPT",
                 "stars": 41,
                 "topics": []
@@ -1784,10 +1763,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-06T21:03:49Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4158,
+                "stars": 4216,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1799,16 +1778,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based retrieval-augmented generation. ",
+                "description": "[TKDE2026] Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based retrieval-augmented generation. ",
                 "homepage": "https://arxiv.org/abs/2501.13958",
                 "id": 876000634,
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-06-02T12:52:38Z",
-                "open_issues": 20,
+                "open_issues": 25,
                 "owner": "DEEP-PolyU",
                 "repo": "Awesome-GraphRAG",
-                "stars": 2685,
+                "stars": 2694,
                 "topics": [
                   "graphrag",
                   "graphrag-paper",
@@ -1858,7 +1837,7 @@
                 "open_issues": 0,
                 "owner": "Graph-RAG",
                 "repo": "GraphRAG",
-                "stars": 602,
+                "stars": 607,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1879,7 +1858,7 @@
                 "open_issues": 5,
                 "owner": "XiaoxinHe",
                 "repo": "G-Retriever",
-                "stars": 560,
+                "stars": 562,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1917,11 +1896,11 @@
                 "id": 925042132,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T22:40:08Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-14T05:38:07Z",
+                "open_issues": 2,
                 "owner": "RManLuo",
                 "repo": "gfm-rag",
-                "stars": 314,
+                "stars": 316,
                 "topics": [
                   "gpt",
                   "graphrag",
@@ -1950,7 +1929,7 @@
                 "open_issues": 0,
                 "owner": "pengboci",
                 "repo": "GraphRAG-Survey",
-                "stars": 292,
+                "stars": 294,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2051,7 +2030,7 @@
                 "open_issues": 0,
                 "owner": "zjunlp",
                 "repo": "WorfBench",
-                "stars": 161,
+                "stars": 162,
                 "topics": [
                   "agent",
                   "agent-planning",
@@ -2085,7 +2064,7 @@
                 "open_issues": 0,
                 "owner": "WxxShirley",
                 "repo": "GNN4TaskPlan",
-                "stars": 157,
+                "stars": 159,
                 "topics": [
                   "autonomous-agents",
                   "graph-learning",
@@ -2138,10 +2117,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-06T07:37:13Z",
-                "open_issues": 147,
+                "open_issues": 137,
                 "owner": "OpenBMB",
                 "repo": "ChatDev",
-                "stars": 34919,
+                "stars": 35024,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2162,7 +2141,7 @@
                 "open_issues": 4,
                 "owner": "metauto-ai",
                 "repo": "GPTSwarm",
-                "stars": 1076,
+                "stars": 1087,
                 "topics": [
                   "agent",
                   "ai",
@@ -2189,11 +2168,11 @@
                 "id": 866016528,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2025-03-23T13:10:20Z",
+                "last_commit": "2026-12-28T14:17:49Z",
                 "open_issues": 3,
                 "owner": "yanweiyue",
                 "repo": "AgentPrune",
-                "stars": 154,
+                "stars": 156,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2210,11 +2189,11 @@
                 "id": 868449960,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2024-12-05T07:17:28Z",
+                "last_commit": "2026-12-28T14:21:07Z",
                 "open_issues": 6,
                 "owner": "yanweiyue",
                 "repo": "GDesigner",
-                "stars": 105,
+                "stars": 106,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2308,11 +2287,11 @@
                 "id": 674153903,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T11:39:44Z",
-                "open_issues": 95,
+                "last_commit": "2026-12-29T21:15:34Z",
+                "open_issues": 131,
                 "owner": "modelscope",
                 "repo": "ms-agent",
-                "stars": 4438,
+                "stars": 4454,
                 "topics": [
                   "agentic-insight",
                   "agentic-search",
@@ -2340,7 +2319,7 @@
                 "open_issues": 7,
                 "owner": "BaranziniLab",
                 "repo": "KG_RAG",
-                "stars": 951,
+                "stars": 952,
                 "topics": [
                   "bert-models",
                   "bioinformatics",
@@ -2412,7 +2391,7 @@
                 "open_issues": 11,
                 "owner": "ozyyshr",
                 "repo": "RepoGraph",
-                "stars": 309,
+                "stars": 310,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2433,7 +2412,7 @@
                 "open_issues": 1,
                 "owner": "ulab-uiuc",
                 "repo": "GraphRouter",
-                "stars": 84,
+                "stars": 87,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2535,11 +2514,11 @@
             "id": 106024057,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-06T06:58:35Z",
-            "open_issues": 1428,
+            "last_commit": "2026-12-31T01:45:09Z",
+            "open_issues": 1503,
             "owner": "pyg-team",
             "repo": "pytorch_geometric",
-            "stars": 24162,
+            "stars": 24207,
             "topics": [
               "deep-learning",
               "geometric-deep-learning",
@@ -2579,7 +2558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:40:52.685Z",
+    "last_updated": "2027-01-01T16:56:39.989Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about Graph-Related LLMs.",
@@ -2588,10 +2567,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2025-11-05T13:18:47Z",
-      "open_issues": 7,
+      "open_issues": 9,
       "owner": "XiaoxinHe",
       "repo": "Awesome-Graph-LLM",
-      "stars": 2450,
+      "stars": 2453,
       "topics": []
     },
     "original_repository_sha": "1c15295842858c68b626e2de0e1aa26cda065920",
