@@ -1766,7 +1766,7 @@
                 "open_issues": 10,
                 "owner": "OSU-NLP-Group",
                 "repo": "HippoRAG",
-                "stars": 4216,
+                "stars": 4217,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -1784,7 +1784,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-06-02T12:52:38Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "DEEP-PolyU",
                 "repo": "Awesome-GraphRAG",
                 "stars": 2694,
@@ -2120,7 +2120,7 @@
                 "open_issues": 137,
                 "owner": "OpenBMB",
                 "repo": "ChatDev",
-                "stars": 35024,
+                "stars": 35019,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:18.079Z"
@@ -2515,10 +2515,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-12-31T01:45:09Z",
-            "open_issues": 1503,
+            "open_issues": 1508,
             "owner": "pyg-team",
             "repo": "pytorch_geometric",
-            "stars": 24207,
+            "stars": 24206,
             "topics": [
               "deep-learning",
               "geometric-deep-learning",
@@ -2545,7 +2545,7 @@
             "open_issues": 24,
             "owner": "varunshenoy",
             "repo": "GraphGPT",
-            "stars": 4422,
+            "stars": 4423,
             "topics": [
               "gpt-3",
               "knowledge-graph"
@@ -2558,7 +2558,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T16:56:39.989Z",
+    "last_updated": "2027-01-02T15:52:23.555Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of AWESOME things about Graph-Related LLMs.",
@@ -2567,7 +2567,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2025-11-05T13:18:47Z",
-      "open_issues": 9,
+      "open_issues": 10,
       "owner": "XiaoxinHe",
       "repo": "Awesome-Graph-LLM",
       "stars": 2453,
